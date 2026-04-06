@@ -1,6 +1,6 @@
 ---
 name: openspec-apply-change
-description: Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks.
+description: "Implement tasks from an OpenSpec change by working through the task checklist, making code changes, and marking tasks complete. Use when the user wants to start implementing, continue implementation, work through tasks, or invokes /opsx:apply."
 license: MIT
 compatibility: Requires openspec CLI.
 metadata:
@@ -11,7 +11,7 @@ metadata:
 
 Implement tasks from an OpenSpec change.
 
-**Input**: Optionally specify a change name. If omitted, check if it can be inferred from conversation context. If vague or ambiguous you MUST prompt for available changes.
+**Input**: Optionally specify a change name. If omitted, infer from conversation context. If ambiguous, prompt for available changes.
 
 **Steps**
 

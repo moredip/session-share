@@ -1,6 +1,6 @@
 ---
 name: openspec-onboard
-description: Guided onboarding for OpenSpec - walk through a complete workflow cycle with narration and real codebase work.
+description: "Guided onboarding for OpenSpec — walks a user through a complete workflow cycle (explore → new → proposal → specs → design → tasks → apply → archive) with narration and real codebase work. Use when the user is new to OpenSpec, wants a tutorial, asks to learn the workflow, or invokes /opsx:onboard."
 license: MIT
 compatibility: Requires openspec CLI.
 metadata:
@@ -9,9 +9,7 @@ metadata:
   generatedBy: "1.1.1"
 ---
 
-Guide the user through their first complete OpenSpec workflow cycle. This is a teaching experience—you'll do real work in their codebase while explaining each step.
-
----
+Guide the user through their first complete OpenSpec workflow cycle. This is a teaching experience — do real work in their codebase while explaining each step.
 
 ## Preflight
 
@@ -453,34 +451,24 @@ You just completed a full OpenSpec cycle:
 
 This same rhythm works for any size change—a small fix or a major feature.
 
----
-
 ## Command Reference
 
 | Command | What it does |
 |---------|--------------|
 | `/opsx:explore` | Think through problems before/during work |
-| `/opsx:new` | Start a new change, step through artifacts |
-| `/opsx:ff` | Fast-forward: create all artifacts at once |
-| `/opsx:continue` | Continue working on an existing change |
-| `/opsx:apply` | Implement tasks from a change |
-| `/opsx:verify` | Verify implementation matches artifacts |
-| `/opsx:archive` | Archive a completed change |
-
----
-
-## What's Next?
+| `/opsx:new <name>` | Start a new change, step by step |
+| `/opsx:ff <name>` | Fast-forward: all artifacts at once |
+| `/opsx:continue <name>` | Continue an existing change |
+| `/opsx:apply <name>` | Implement tasks from a change |
+| `/opsx:verify <name>` | Verify implementation matches artifacts |
+| `/opsx:archive <name>` | Archive a completed change |
 
 Try `/opsx:new` or `/opsx:ff` on something you actually want to build. You've got the rhythm now!
 ```
 
----
-
 ## Graceful Exit Handling
 
-### User wants to stop mid-way
-
-If the user says they need to stop, want to pause, or seem disengaged:
+If the user wants to stop mid-way, pause, or just wants the command reference:
 
 ```
 No problem! Your change is saved at `openspec/changes/<name>/`.
@@ -488,35 +476,9 @@ No problem! Your change is saved at `openspec/changes/<name>/`.
 To pick up where we left off later:
 - `/opsx:continue <name>` - Resume artifact creation
 - `/opsx:apply <name>` - Jump to implementation (if tasks exist)
-
-The work won't be lost. Come back whenever you're ready.
 ```
 
 Exit gracefully without pressure.
-
-### User just wants command reference
-
-If the user says they just want to see the commands or skip the tutorial:
-
-```
-## OpenSpec Quick Reference
-
-| Command | What it does |
-|---------|--------------|
-| `/opsx:explore` | Think through problems (no code changes) |
-| `/opsx:new <name>` | Start a new change, step by step |
-| `/opsx:ff <name>` | Fast-forward: all artifacts at once |
-| `/opsx:continue <name>` | Continue an existing change |
-| `/opsx:apply <name>` | Implement tasks |
-| `/opsx:verify <name>` | Verify implementation |
-| `/opsx:archive <name>` | Archive when done |
-
-Try `/opsx:new` to start your first change, or `/opsx:ff` if you want to move fast.
-```
-
-Exit gracefully.
-
----
 
 ## Guardrails
 
