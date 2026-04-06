@@ -1,6 +1,6 @@
 ---
 name: openspec-bulk-archive-change
-description: Archive multiple completed changes at once. Use when archiving several parallel changes.
+description: "Archive multiple completed OpenSpec changes in a single batch operation, resolving spec conflicts by checking the codebase. Use when the user wants to archive several parallel changes at once, clean up completed work, or invokes /opsx:bulk-archive."
 license: MIT
 compatibility: Requires openspec CLI.
 metadata:
@@ -9,9 +9,7 @@ metadata:
   generatedBy: "1.1.1"
 ---
 
-Archive multiple completed changes in a single operation.
-
-This skill allows you to batch-archive changes, handling spec conflicts intelligently by checking the codebase to determine what's actually implemented.
+Archive multiple completed changes in a single operation, handling spec conflicts intelligently by checking the codebase to determine what's actually implemented.
 
 **Input**: None required (prompts for selection)
 
